@@ -1,5 +1,3 @@
-/* eslint-env node */
-
 const browsers = (process.env.TEST_BROWSERS || 'ChromeHeadless').split(',');
 
 // use puppeteer provided Chrome for testing
