@@ -3,7 +3,8 @@
     "strict": true,
     "target": "ES2022",
     "module": "nodenext",
-    "moduleResolution": "nodenext"
+    "moduleResolution": "nodenext",
+    "types": [ "mocha" ]
   },
   "include": [
     "lib",
