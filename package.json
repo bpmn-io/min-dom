@@ -58,7 +58,7 @@
     "puppeteer": "^24.32.1",
     "rollup": "^4.69.3",
     "typescript": "^5.9.3",
-    "webpack": "^5.103.0"
+    "webpack": "^5.113.0"
   },
   "files": [
     "dist"
